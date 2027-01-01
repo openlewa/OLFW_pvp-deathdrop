@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-deathdrop'
+author 'openlewa'
 description 'Drop inventory (except hotbar) and cash on hospital respawn'
 version '1.0.0'
 
